@@ -10,7 +10,7 @@ Fluorescence images typically include multiple channels such as *DAPI (nuclei)* 
   * Compatible with large-scale, multi-condition datasets
 
 #### 2. Cell Segmentation ####
-  * Utilizes the *cyto 3* / *nuclei* pretrained models from [Cellpose]([https://cellpose.readthedocs.io/en/latest/index.html](https://www.cellpose.org/))
+  * Utilizes the *cyto 3* / *nuclei* pretrained models from [Cellpose](https://cellpose.readthedocs.io/en/latest/index.html](https://www.cellpose.org/)
   * Enables robust segmentation of nuclei and whole-cell regions
 
 #### 3. Feature Extraction ####
