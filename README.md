@@ -4,7 +4,7 @@ This code constitutes a toolset for processing and analysing high-throughput flu
 
 ### The pipeline comprises the following features:
 * Images are grouped by referencing the file/folder names of each image.
-* Cell segmentation is performed using the default *cyto3* model / *nuclei* model within CellPose [Cellpose Link](https://cellpose.readthedocs.io/en/latest/index.html).
+* Cell segmentation is performed using the default *cyto3* model / *nuclei* model within [Cellpose](https://cellpose.readthedocs.io/en/latest/index.html).
 * The following can be extracted for each cell: nuclear morphology, nuclear intensity, cell morphology, and the intensity of target molecules per segment.
 * Bar/ line/ violin plot can be easily generated.
 * Principal component analysis can be performed at single-cell level/ bulk level.
