@@ -1,11 +1,31 @@
-# Immunofluorescence-based Morphological Analysis
-![Outline_of_IFexperiments](/Users/kono/Downloads/Morphological_based_analysis_Python_set/260218_MCF7_Cyclic_2nd/New Folder With Items/Image1.png)
-This code constitutes a toolset for processing and analysing high-throughput fluorescence microscopy images comprising multiple channels, including nuclei (DAPI) and the α-tubulin cytoskeleton.
+# Immunofluorescence Morphological Analysis
+This repository provides a Python-based analysis pipeline for high-throughput immunofluorescence microscopy data.
+It enables automated cell segmentation, quantitative feature extraction, and statistical analysis at the single-cell level.
+Fluorescence images typically include multiple channels such as *DAPI (nuclei)* and *α-tubulin (cytoskeleton) *, allowing comprehensive morphological and intensity-based profiling.
 
-### The pipeline comprises the following features:
-* Images are grouped by referencing the file/folder names of each image.
-* Cell segmentation is performed using the default *cyto3* model / *nuclei* model within [Cellpose](https://cellpose.readthedocs.io/en/latest/index.html).
-* The following can be extracted for each cell: nuclear morphology, nuclear intensity, cell morphology, and the intensity of target molecules per segment.
-* Bar/ line/ violin plot can be easily generated.
-* Principal component analysis can be performed at single-cell level/ bulk level.
-* Statistical testing using t-tests is also possible.
+### Key Features:
+1. Automated Image Organization
+  * Images are grouped and processed based on file and folder naming conventions
+  * Compatible with large-scale, multi-condition datasets
+
+2. Cell Segmentation
+  * Utilizes the *cyto 3* / *nuclei* pretrained models from [Cellpose](https://cellpose.readthedocs.io/en/latest/index.html)
+  * Enables robust segmentation of nuclei and whole-cell regions
+
+3. Feature Extraction
+  * Nuclear morphology (area, shape descriptors, etc.)
+  * Nuclear intensity
+  * Whole-cell morphology (area, shape descriptors, etc.)
+  * Target protein intensity per cell(nucleus, cytoplasm)
+
+4. Data Visualization
+  * Bar plots
+  * Line plots
+  * Violin plots
+
+5. Multivariate Analysis
+  * Single-cell level
+  * Population (bulk) level
+
+6. Statistical Testing
+  * Two-sample t-tests for condition comparison
