@@ -1,7 +1,7 @@
 # Immunofluorescence-based Morphological Analysis
-This repository provides a Python-based analysis pipeline for high-throughput immunofluorescence microscopy data.
-It enables automated cell segmentation, quantitative feature extraction, and statistical analysis at the single-cell level.
-Fluorescence images typically include multiple channels such as *DAPI (nuclei)* and *α-tubulin (cytoskeleton)*, allowing comprehensive morphological and intensity-based profiling.
+This repository provides a Python-based analysis pipeline for high-content immunofluorescence microscopy data.
+It enables the automated cell segmentation, single-cell feature extraction, and quantitative analysis.
+Although this pipeline is applicable to single channel dataset such as DAPI alone, it is recommmended to prepare multiple channel dataset, including *DAPI (nuclei)* and *α-tubulin (cytoskeleton)*, allowing comprehensive and more advanced morphological analysis.
 
 
 ### Key Features:
